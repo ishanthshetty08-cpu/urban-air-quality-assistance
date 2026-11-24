@@ -1,0 +1,10 @@
+{
+  "name": "Smart Air Guardian",
+  "description": "A GenAI-powered clean-air companion helping families and communities navigate winter smog and urban air pollution with live air quality alerts, personalized low-emission routines, indoor air hacks, and transparent impact insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
